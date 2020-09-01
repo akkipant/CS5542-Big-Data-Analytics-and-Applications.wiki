@@ -27,7 +27,7 @@ In this ICP we learned how to work with Google Colab Notebook and explored the d
 
 ## Map the string into int and found correlation
 
-![](https://github.com/akkipant/CS5542-Big-Data-Analytics-and-Applications/blob/master/ICP-1/Documentation/loadExplore.png?raw=true)
+![](https://github.com/akkipant/CS5542-Big-Data-Analytics-and-Applications/blob/master/ICP-1/Documentation/mapCorr.png?raw=true)
 
 ### Brief Explanation
 1.	Here I have mapped the string value into int values so the correlation can be found.
